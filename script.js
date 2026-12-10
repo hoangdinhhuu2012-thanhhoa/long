@@ -4,7 +4,7 @@ function login() {
     let user = document.getElementById("user").value;
     let pass = document.getElementById("pass").value;
 
-    if (user === "admin" && pass === "123456") {
+    if (user === "longthichthucanh" && pass === "luongloptruong") {
         window.location.href = "quiz.html";
     } else {
         document.getElementById("error").innerText =
@@ -20,29 +20,29 @@ function logout() {
 // Câu hỏi
 const questions = [
     {
-        q: "HTML là gì?",
-        a: ["Ngôn ngữ đánh dấu", "Ngôn ngữ lập trình", "Phần mềm", "Trình duyệt"],
-        correct: 0
+        q: "Long tên là gì?",
+        a: ["Lương Bá Khí", "Lương Bá Khéo", "Lương Bá Long", "Lương Lốp Trưởng"],
+        correct: 0, 1, 3
     },
     {
-        q: "CSS dùng để làm gì?",
-        a: ["Lập trình", "Trang trí website", "Lưu dữ liệu", "Tạo máy chủ"],
+        q: "Long yêu ai?",
+        a: ["Minh Anh", "Thục Anh", "Hà Vân", "Em áo nâu"],
         correct: 1
     },
     {
-        q: "JavaScript giúp website?",
-        a: ["Tương tác", "In tài liệu", "Lưu ảnh", "Tạo mạng"],
-        correct: 0
-    },
-    {
-        q: "Ai đã tạo ra bài hát 'Billie Jean'?",
-        a: ["Barack Obama", "Skibidi Toilet", "John", "Michael Jackson"],
-        correct: 3
-    },
-    {
-        q: "Ai là người lên mặt trăng đầu tiên?",
-        a: ["Yuri Gagarin", "Chú Cuội", "Neil Armstrong", "Levy Rozman"],
+        q: "Long tặng cho Thục Anh cái gì?",
+        a: ["Cái bút", "Cái thước", "Móc khóa", "Cuốn vở"],
         correct: 2
+    },
+    {
+        q: "Vì sao Long Yêu Thục Anh?",
+        a: ["Xinh", "Giàu", "Bạn thuở nhỏ", "Long ko yêu Thục Anh"],
+        correct:0
+    },
+    {
+        q: "Long có yêu Thục Anh Ko?",
+        a: ["Không", "Có"],
+        correct: 1
     },
 ];
 
@@ -163,13 +163,6 @@ function restart() {
     showPage("intro");
 }
 
-document.querySelectorAll("button").forEach(button => {
-    button.addEventListener("click", function() {
-        let sound = document.getElementById("snap");
-
-        sound.currentTime = 0;
-        sound.play();
-    });
 });
 function music() {
     let music = document.getElementById("lobby");
