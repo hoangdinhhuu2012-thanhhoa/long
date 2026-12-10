@@ -4,7 +4,7 @@ function login() {
     let user = document.getElementById("user").value;
     let pass = document.getElementById("pass").value;
 
-    if (user === "long" && pass === "67") {
+    if (user === "admin" && pass === "123456") {
         window.location.href = "quiz.html";
     } else {
         document.getElementById("error").innerText =
